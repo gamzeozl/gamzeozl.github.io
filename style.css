@@ -24,6 +24,7 @@ a:hover{text-decoration:underline}
 .pic img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
 .side{background:var(--card);border-radius:8px;box-shadow:0 1px 3px rgba(20,40,70,.08);overflow:hidden;position:sticky;top:16px}
 .side a{display:block;padding:12px 18px;color:var(--ink);border-left:4px solid transparent;border-bottom:1px solid var(--line);font-size:15px}
+.side a.sub{padding-left:34px;font-size:.93em}
 .side a:hover{background:#f5f7fa;text-decoration:none}
 .side a.on{border-left-color:var(--acc);background:#f2f5f9;color:var(--navy);font-weight:600}
 .side a.cv{background:var(--navy);color:#fff;text-align:center;border:0;font-weight:600}
